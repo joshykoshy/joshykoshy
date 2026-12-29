@@ -15,7 +15,7 @@ Final-year computer engineering student at the University of Wollongong in Dubai
 | [![FINESSE](covers/finesse.png)](https://github.com/joshykoshy/Agentic-AI-for-Sustainable-Finance-An-Autonomous-Approach-to-Green-Investment) | [![Rexetive](covers/rexetive.png)](https://github.com/joshykoshy/Rexetive) |
 | **FINESSE.** An AI agent that weighs returns against sustainability. Co-author, ISDIA 2026, Dubai. | **Rexetive.** An AI panel reviews community theories. Finalist, SuiHub Decentralized Autonomy Blockathon. |
 
-EMI Classification, S.C.O.R.E, FINESSE, BridgeBot and Rexetive were built with [Mayank Tadepalli](https://github.com/mayankt411) and teammates.
+I built Kalman Trust Gate as part of my own GPS work. I worked on the other five with [Mayank Tadepalli](https://github.com/mayankt411) and teammates.
 
 ## What I work with
 
